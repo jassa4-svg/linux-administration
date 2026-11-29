@@ -1,11 +1,4 @@
-<!DOCTYPE html>
-<html lang="fi">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Viikko 5 – LLM-chat (CI/CD)</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-</head>
+  GNU nano 8.7.1                                                                                   templates/index.html *                                                                                          </head>
 <!-- data-base = alipolku (esim. /viikko5), jota app.js käyttää API-kutsuissa -->
 <body data-base="{{ request.script_root }}">
   <main class="chat">
@@ -26,6 +19,17 @@
                 placeholder="Kirjoita viesti… (Enter lähettää, Shift+Enter rivinvaihto)" required></textarea>
       <button type="submit" id="send" class="btn">Lähetä</button>
     </form>
+
+     <section id="messages" class="chat__messages" aria-live="polite">
+      <p class="chat__empty" id="empty-hint">Keskustelu pysyy uudelleenladatessa, mutta ei pysy kun vaihtaa selainsessiota.</p>
+      <p class="chat__empty" id="empty-hint">pyyntöketju: Nginx -> snippet /viikko5/ -> soketti -> Gunicorn -> Flask</p>
+      <p class="chat__empty" id="empty-hint">Kun lähetät commitin main haaralle, ci-cd linjasto 'triggeröi'. Ensin se tarkistaa tiedostojen syntaksin, jonka jälkeen se lähettää keinotekoisen kuorman jokaiseen s>
+      <p class="chat__empty" id="empty-hint">Viikko 5 lisättiin include snippettinä nginx asetuksiin. Tämä on hyvä, ja skaalautuva tapa, sillä nginx default tiedosto pysyy lyhkäisenä.</p>
+
+ 
+< viikko5 kansion sisälle .github kansion, en roottiin. Jouduin värkkäämään polkuja ci-cd tiedostossa, jotta sain sen toimimaan. Käytin erillistä ssh-avainta.</p>
+
+     </section>
   </main>
   <script src="{{ url_for('static', filename='app.js') }}"></script>
 </body>
