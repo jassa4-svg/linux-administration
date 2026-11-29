@@ -1,0 +1,7 @@
+How to set up and deploy this application.
+
+Copy scripts/server-setup.sh to your server and run it.
+Clone this repo, and set up repository secrets.
+
+When you push a commit it triggers the ci-cd pipeline, which first checks the syntax of the files. 
+Then it checks all the routes of the app using a monkeyload.
